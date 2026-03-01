@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/treksetgo/TrekSetGo.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/resources/atdroute.csv</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/resources/atd.csv</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/AbbottabadPanel.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/TravelerPanel.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/resources/pk.csv</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/resources/route.csv</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/FuelEstimator.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/WeatherNavigator.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/Dashboard.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/Sign_In.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/Sign_Up.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/TrafficAnalyzer.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/utils/LoggedInUser.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/Management_System.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/utils/UpcomingTrips.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/Trip.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/ui/ChatbotPanel.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/utils/ChatbotClient.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/graph/PathFinder.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/graph/PathResult.java</file>
+            <file>file:/C:/Users/hp/Documents/NetBeansProjects/TrekSetGo/src/graph/Graph.java</file>
+        </group>
+    </open-files>
+</project-private>

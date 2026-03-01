@@ -1,0 +1,31 @@
+Source,Destination,Distance(km),Duration(minutes)
+Salhad,General Bus Stand,2.0,6
+General Bus Stand,Fawara Chowk Abbottabad,0.3,2
+Fawara Chowk Abbottabad,Gami Adda,0.6,3
+Fawara Chowk Abbottabad,Kunj Ground,0.2,1
+Kunj Ground,Gami Adda,0.5,3
+Gami Adda,Main Bazaar Abbottabad,0.5,4
+Gami Adda,Murree Road Abbottabad,0.9,4
+Main Bazaar Abbottabad,Abbottabad Club,0.5,5
+Shimla Hill Abbottabad,Abbottabad Club,4.3,12
+Abbottabad Club,Murree Road Abbottabad,0.8,4
+Murree Road Abbottabad,Link Rd Abbottabad Pakistan,2.2,5
+Murree Road Abbottabad,COMSATS Dhamtour Campus,8.0,19
+Murree Road Abbottabad,Supply Abbottabad,1.9,6
+Kunj Ground,Link Rd Abbottabad Pakistan,0.8,10
+Link Rd Abbottabad Pakistan,COMSATS Dhamtour Campus,6.4,20
+COMSATS Dhamtour Campus,Dhamtour,1.0,5
+Dhamtour,Harnoi,6.5,22
+COMSATS Dhamtour Campus,Nawan Shehr,5.0,20
+Nawan Shehr,Ilyasi Masjid,1.1,5
+Ilyasi Masjid,Jinnahabad,4.6,16
+Ilyasi Masjid,Kakul,2.9,8
+Kakul,PMA Kakul,0.3,1
+PMA Kakul,Habibullah Colony,2.0,8
+Habibullah Colony,Jinnahabad,1.8,7
+Supply Abbottabad,Jadoon Plaza,2.1,7
+Jadoon Plaza,Jinnahabad,0.8,4
+Jadoon Plaza,Mandian Abbottabad,0.5,7
+COMSATS Abbottabad Campus,Jinnahabad,1.7,5
+Ayub Medical Complex,Mandian Abbottabad,0.5,8
+

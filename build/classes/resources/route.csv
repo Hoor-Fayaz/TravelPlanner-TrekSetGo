@@ -1,0 +1,46 @@
+source,destination,distance,duration
+Karachi, Hyderabad Pakistan,150,2.5
+Hyderabad Pakistan,Sukkur,310,4.5
+Karachi,Sukkur,450,7.0
+Sukkur,Sibi,320,5.5
+Sibi,Kalat,160,2.8
+Sibi,Quetta,160,2.8
+Sibi,Bahawalpur,430,6.5
+Kalat,Gwadar,490,8.0
+Kalat,Quetta,90,1.5
+Bahawalpur,Multan,90,1.5
+Multan,Sahiwal,150,2.5
+Multan,Faisalabad,190,3.0
+Sahiwal,Lahore,130,2.2
+Sahiwal,Faisalabad,110,1.8
+Faisalabad,Lahore,120,2.0
+Faisalabad,Gujranwala,150,2.5
+Gujranwala,Sialkot City,55,1.0
+Gujranwala,Lahore,70,1.2
+Lahore,Sialkot City,125,2.0
+Lahore,Islamabad,340,5.0
+Islamabad,Murree,50,1.2
+Islamabad,Rawalpindi,15,0.3
+Islamabad,Haripur,65,1.0
+Haripur,Swabi,60,1.0
+Haripur,Abbottabad,35,0.8
+Haripur,Rawalpindi,60,1.0
+Rawalpindi,Abbottabad,110,2.0
+Rawalpindi,Peshawar,180,3.0
+Abbottabad,Murree,90,1.8
+Abbottabad,Mansehra,25,0.5
+Murree,Muzaffarabad,85,1.8
+Muzaffarabad,Balakot,70,1.5
+Muzaffarabad,Mansehra,80,1.5
+Balakot,Mansehra,40,1.0
+Swabi,Mardan,40,0.7
+Swabi,Charsadda,80,1.0
+Mardan,Nowshera,45,0.8
+Mardan,Charsadda,35,0.7
+Charsadda,Nowshera,30,0.5
+Charsadda,Peshawar,45,0.8
+Peshawar,Nowshera,45,0.8
+Peshawar,Mardan,50,0.8
+Bahawalpur,Sukkur,430,6.5
+Swabi,Nowshera,30,0.5
+Faisalabad,Islamabad,341,4.5
